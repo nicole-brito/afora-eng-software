@@ -2,7 +2,7 @@
 
 **Conectando pessoas no mundo real.**
 
-O Afora é um aplicativo que conecta jovens de 18 a 28 anos a clubes e encontros presenciais perto de onde moram: leitura, corrida, jogos de tabuleiro, voluntariado e outros. A ideia é usar a tecnologia como ponte para o mundo real: o usuário descobre um clube, confirma presença, faz check-in no encontro e continua a conversa com o grupo depois.
+O Afora é um aplicativo que conecta jovens de 18 a 28 anos a clubes e encontros presenciais perto de onde moram, por exemplo: clubes de leitura, corrida, jogos de tabuleiro, voluntariado e outros. A ideia é usar a tecnologia como ponte para o mundo real: o usuário descobre um clube, confirma presença, faz check-in no encontro e continua a conversa com o grupo depois.
 
 Projeto final da disciplina de Engenharia de Software do curso de Análise e Desenvolvimento de Sistemas (ADS).
 
