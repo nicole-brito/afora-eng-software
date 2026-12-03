@@ -6,6 +6,10 @@ O Afora é um aplicativo que conecta jovens de 18 a 28 anos a clubes e encontros
 
 Projeto final da disciplina de Engenharia de Software do curso de Análise e Desenvolvimento de Sistemas (ADS).
 
+## Vídeo da apresentação
+
+[Assista no Google Drive](https://drive.google.com/file/d/17XkGiJjX5gbLRs0y4xmj8UD1ovO64ZA2/view?usp=drive_link)
+
 ## O problema
 
 Jovens adultos vivem conectados, mas sentem falta de vínculos presenciais. A cada mudança de fase (cidade nova, fim da faculdade, emprego novo) se perde a estrutura social que facilitava fazer amigos. Além disso, achar um grupo com interesses parecidos e aparecer sozinho num encontro com desconhecidos é uma barreira real, principalmente para mulheres.
